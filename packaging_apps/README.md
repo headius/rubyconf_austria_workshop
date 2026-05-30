@@ -11,6 +11,8 @@ The Warbler project provides two ways to package a JRuby application:
 * As a standalone executable JAR file, runnable by any compatible JDK
 * As a WAR file (Web Application), deployable on any Java EE or Jakarta EE server
 
+Follow along with the [Warbler tutorial](warbler/README.md) for more.
+
 Embedding JRuby
 ---------------
 

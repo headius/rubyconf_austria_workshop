@@ -7,4 +7,4 @@ All OpenJDK builds ship with the Swing GUI toolkit. Swing provides a rich set of
 
 This directory contains a few small examples of using Swing components from Ruby.
 
-* [The classic "frame and button" example"](swing/frame_and_button.rb)
+* [The classic "frame and button" example"](frame_and_button.rb)
