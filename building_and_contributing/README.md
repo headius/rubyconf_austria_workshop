@@ -1,16 +1,10 @@
-Building JRuby
-==============
+Building and Contributing to JRuby
+==================================
 
-JRuby is very easy to build once you have a JDK installed, and once you can build JRuby it's simple to patch and contribute to the project.
+The JRuby team strives to make it as easy as possible to contribute to JRuby, even though Ruby implementations are generally large and complex. This guide will help you get started with the JRuby codebase and soon (hopefully) you'll be pushing improvements to JRuby yourself.
 
-1. [Install a JDK](../getting_started/install_jdk.md)
-2. Clone JRuby from GitHub
-```text
-git clone git@github.com:jruby/jruby.git
-```
-3. Run Maven from the cloned repository to build JRuby
-```text
-cd jruby
-./mvnw
-```
+This guide is divided into sections:
 
+* [Building JRuby](building_jruby.md)
+* [Navigating the JRuby Codebase](jruby_codebase.md)
+* [Contributing to JRuby](contributing.md)
